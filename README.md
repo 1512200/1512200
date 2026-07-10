@@ -1,4 +1,4 @@
-```markdown
+
 <h1 align="center">Hi 👋, I'm Atika El Hadji</h1>
 
 <h3 align="center">
@@ -52,17 +52,8 @@ I enjoy transforming data into meaningful insights and building intelligent, sca
 - **Real-Time Fraud Detection:** Kafka, Spark Streaming, MLflow, PostgreSQL, and Power BI.
 - **Customer Sentiment Analysis:** Web scraping, NLP, DBT, Airflow, and PostgreSQL.
 
----
 
-## 📊 GitHub Statistics
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true" />
-</p>
 
 ---
 
